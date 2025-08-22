@@ -35,7 +35,7 @@ export default async function Home() {
             </Button>
           </div>
           <Image
-            alt="Banner Image"
+            alt="Hero Image"
             src={products.data[0].images[0]}
             className="rounded"
             width={450}
