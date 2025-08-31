@@ -1,5 +1,5 @@
 import { ProductList } from "@/components/product-list";
-import { stripe } from "@/lib/stripe";
+import { stripe } from "@/src/lib/stripe";
 
 export default async function ProductsPage() {
   const products = await stripe.products.list({

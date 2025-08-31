@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { stripe } from "@/lib/stripe";
+import { stripe } from "@/src/lib/stripe";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Carousel } from "@/components/carousel";

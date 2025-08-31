@@ -1,5 +1,5 @@
 import { ProductDetail } from "@/components/product-detail";
-import { stripe } from "@/lib/stripe";
+import { stripe } from "@/src/lib/stripe";
 
 export default async function ProductPage({
   params,
